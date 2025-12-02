@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # backend-angular
 
 This project was created using the [Ktor Project Generator](https://start.ktor.io).
@@ -37,3 +38,7 @@ If the server starts successfully, you'll see the following output:
 2024-12-04 14:32:45.682 [main] INFO  Application - Responding at http://0.0.0.0:8080
 ```
 
+=======
+# U3.ACT03.BACKEND-EN-KTOR
+Entrega del backend de una app de catálogo de datos de música. Utilizar PostgreSQL y la siguiente estructura de base de datos utilizando uuid.  Se necesita CRUD completo de todas las entidades (crear, eliminar, ver y actualizar). Se necesita proteger del borrado en cascada.
+>>>>>>> 7a4484d7b776a7e89e52b60164741b8f1593fff5
