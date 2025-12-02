@@ -1,0 +1,103 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+
+> Task :compileKotlin
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/Databases.kt:17:28 Unresolved reference 'Artists'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/Databases.kt:17:37 Unresolved reference 'Albums'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Album.kt:1:1 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:1:1 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:1:2 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:1:3 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:1:4 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:2:1 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:2:9 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:2:12 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:2:13 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:2:20 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:2:21 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:2:27 Syntax error: imports are only allowed in the beginning of file.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:34:19 Unresolved reference 'Album'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:34:37 Unresolved reference 'Albums'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:36:1 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:36:2 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Artist.kt:36:3 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Track.kt:25:41 Unresolved reference 'Albums'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/models/Track.kt:34:18 Unresolved reference 'Album'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:16:32 Inapplicable candidate(s): suspend fun <reified T : Any> ApplicationCall.receive(): T
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:16:40 Unresolved reference 'ArtistDto'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:19:36 Unresolved reference 'name'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:20:37 Unresolved reference 'genre'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:54:61 Cannot infer type for value parameter 'album'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:55:33 Cannot infer type for type parameter 'V'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:56:42 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:56:51 Unresolved reference 'id'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:57:45 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:57:54 Unresolved reference 'title'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:58:46 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:58:55 Unresolved reference 'tracks'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:58:68 Cannot infer type for value parameter 'track'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:59:41 Cannot infer type for type parameter 'V'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:60:50 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:60:59 Unresolved reference 'id'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:61:53 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:61:62 Unresolved reference 'title'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:62:56 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:62:65 Unresolved reference 'duration'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:85:32 Inapplicable candidate(s): suspend fun <reified T : Any> ApplicationCall.receive(): T
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:85:40 Unresolved reference 'ArtistDto'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:89:36 Unresolved reference 'name'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:90:37 Unresolved reference 'genre'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:115:32 Inapplicable candidate(s): suspend fun <reified T : Any> ApplicationCall.receive(): T
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:115:40 Unresolved reference 'AlbumDto'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:117:54 Unresolved reference 'artistId'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:119:37 Unresolved reference 'Album'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:120:29 Unresolved reference 'title'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:120:41 Unresolved reference 'title'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:121:29 Unresolved reference 'releaseYear'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:121:47 Unresolved reference 'releaseYear'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:122:34 Unresolved reference 'artist'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:144:33 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:145:21 Unresolved reference 'Album'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:145:41 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:145:41 Cannot infer type for type parameter 'R'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:145:47 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:146:25 Cannot infer type for type parameter 'V'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:147:34 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:147:43 Unresolved reference 'id'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:148:37 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:148:46 Unresolved reference 'title'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:149:43 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:149:52 Unresolved reference 'releaseYear'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:150:40 Cannot infer type for type parameter 'B'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:150:49 Unresolved reference 'artist'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:164:32 Inapplicable candidate(s): suspend fun <reified T : Any> ApplicationCall.receive(): T
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:164:40 Unresolved reference 'AlbumDto'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:166:33 Unresolved reference 'Album'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:167:28 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:167:34 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:168:25 Unresolved reference 'title'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:168:37 Unresolved reference 'title'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:169:25 Unresolved reference 'releaseYear'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:169:43 Unresolved reference 'releaseYear'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:183:33 Unresolved reference 'Album'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:196:33 Unresolved reference 'Album'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:229:54 Unresolved reference 'id'.
+
+> Task :compileKotlin FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 34s
+1 actionable task: 1 executed

@@ -1,0 +1,36 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+
+> Task :compileKotlin
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:35:48 Unresolved reference 'albums'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:35:61 Cannot infer type for value parameter 'album'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:37:51 Unresolved reference 'id'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:38:54 Unresolved reference 'title'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:39:55 Unresolved reference 'tracks'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:39:68 Cannot infer type for value parameter 'track'. Specify it explicitly.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:41:59 Unresolved reference 'id'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:42:62 Unresolved reference 'title'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:43:65 Unresolved reference 'duration'.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:73:30 Suspension functions can only be called within coroutine body.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:75:30 Suspension functions can only be called within coroutine body.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:93:30 Suspension functions can only be called within coroutine body.
+e: file:///C:/Users/jaras/Downloads/BACKEND-MUSI/backend-angular/src/main/kotlin/routes/MusicRoutes.kt:95:30 Suspension functions can only be called within coroutine body.
+
+> Task :compileKotlin FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 33s
+1 actionable task: 1 executed
